@@ -11,11 +11,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Deutschlandticket',de,Verkehrswende,#8888ff,#8888ff,2,0.3722493906240339
 'Dienstwagenprivileg',de,Verkehrswende,#8888ff,#8888ff,1,0.3631132578487498
 'e-Auto Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3351839363935063
-'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.3196770520620436
 'Mobilität Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.317320029892709
 'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.3077038085969075
 'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3017196124999999
 'Ökologie Klimawandel',de,Oekologie,#88ffff,#88ffff,1,0.288652376457254
+'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.27172549425273707
 'eFuels',de,Verkehrswende,#8888ff,#8888ff,1,0.2611289417331796
 'Urbane Hitzeinsel',de,Urbane_Hitzeinsel,#ff00ff,#ff00ff,1,0.2608844193932355
 'Blowups Autobahn',de,Verkehrswende,#8888ff,#8888ff,1,0.2602331657812499
@@ -27,7 +27,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
 'Energiewende',de,Energiewende,#88ff88,#88ff88,3,0.2056923524584981
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
-'Radwege Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.19412075148662947
+'Radwege Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1941207514866294
 'autofreie Stadt',de,Verkehrswende,#8888ff,#8888ff,1,0.1899468765125306
 'Wärmewende',de,Waermewende,#ffff00,#ffff00,1,0.1822864282619446
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1678910914378105
