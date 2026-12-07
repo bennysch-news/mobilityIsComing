@@ -12,7 +12,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dienstwagenprivileg',de,Verkehrswende,#8888ff,#8888ff,1,0.3631132578487498
 'e-Auto Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3351839363935063
 'Mobilität Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.317320029892709
-'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3017196124999999
 'Ökologie Klimawandel',de,Oekologie,#88ffff,#88ffff,1,0.288652376457254
 'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.271725494252737
 'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.2621483873073714
@@ -22,6 +21,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kreuzschiffe Klima',de,Verkehrswende,#8888ff,#8888ff,1,0.2602331657812499
 'hocheffizenter Verbrenner',de,Verkehrswende,#8888ff,#8888ff,1,0.2602331657812499
 'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2567652435738635
+'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2564616706249999
 'e-Fuels',de,Verkehrswende,#8888ff,#8888ff,1,0.2311143684783281
 'Kerosinsteuer',de,Verkehrswende,#8888ff,#8888ff,1,0.2217532464140624
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
