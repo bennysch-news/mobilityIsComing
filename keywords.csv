@@ -4,7 +4,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tempolimit',de,Verkehrswende,#8888ff,#8888ff,2,0.5955061437096774
 'öffentlicher Nahverkehr',de,Verkehrswende,#8888ff,#8888ff,1,0.5865002999999999
 'Spritpreise',de,Verkehrswende,#8888ff,#8888ff,3,0.5687404994999999
-'LKW Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.5019716191093826
+'LKW Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.4269759062429752
 'Fahrverbote',de,Verkehrswende,#8888ff,#8888ff,1,0.4145406785752015
 'Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3958091170127781
 'Pendlerpauschale',de,Verkehrswende,#8888ff,#8888ff,1,0.3902381417962499
@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.2309666701148264
 'Kerosinsteuer',de,Verkehrswende,#8888ff,#8888ff,1,0.2217532464140624
 'Urbane Hitzeinsel',de,Urbane_Hitzeinsel,#ff00ff,#ff00ff,1,0.2217517564842501
-'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.21825045703778395
+'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2182504570377839
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
 'Energiewende',de,Energiewende,#88ff88,#88ff88,3,0.2056923524584981
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
