@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Niedrigwasser',de,Verkehrswende,#8888ff,#8888ff,2,0.6001104531136363
 'Tempolimit',de,Verkehrswende,#8888ff,#8888ff,2,0.5955061437096774
-'öffentlicher Nahverkehr',de,Verkehrswende,#8888ff,#8888ff,1,0.5865002999999999
 'Spritpreise',de,Verkehrswende,#8888ff,#8888ff,3,0.5687404994999999
 'Elektromobilität',de,Verkehrswende,#8888ff,#8888ff,3,0.5577570068951613
+'öffentlicher Nahverkehr',de,Verkehrswende,#8888ff,#8888ff,1,0.49897531499999986
 'LKW Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.4269759062429752
 'Fahrverbote',de,Verkehrswende,#8888ff,#8888ff,1,0.4145406785752015
 'Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3958091170127781
@@ -12,7 +12,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dienstwagenprivileg',de,Verkehrswende,#8888ff,#8888ff,1,0.3631132578487498
 'e-Auto Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3351839363935063
 'Ökologie Klimawandel',de,Oekologie,#88ffff,#88ffff,1,0.288652376457254
-'Mobilität Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.27017207040880264
+'Mobilität Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.2701720704088026
 'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.2621483873073714
 'eFuels',de,Verkehrswende,#8888ff,#8888ff,1,0.2611289417331796
 'Kreuzschiffe Klima',de,Verkehrswende,#8888ff,#8888ff,1,0.2602331657812499
