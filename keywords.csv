@@ -15,7 +15,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mobilität Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.2701720704088026
 'eFuels',de,Verkehrswende,#8888ff,#8888ff,1,0.2611289417331796
 'Kreuzschiffe Klima',de,Verkehrswende,#8888ff,#8888ff,1,0.2602331657812499
-'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2564616706249999
 'e-Fuels',de,Verkehrswende,#8888ff,#8888ff,1,0.2311143684783281
 'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.2309666701148264
 'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.2228262192112657
@@ -24,6 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Blowups Autobahn',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'hocheffizenter Verbrenner',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2182504570377839
+'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2179924200312499
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
 'Energiewende',de,Energiewende,#88ff88,#88ff88,3,0.2056923524584981
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
