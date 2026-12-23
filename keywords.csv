@@ -2,8 +2,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Niedrigwasser',de,Verkehrswende,#8888ff,#8888ff,2,0.6001104531136363
 'Tempolimit',de,Verkehrswende,#8888ff,#8888ff,2,0.5955061437096774
 'Spritpreise',de,Verkehrswende,#8888ff,#8888ff,3,0.5687404994999999
-'Elektromobilität',de,Verkehrswende,#8888ff,#8888ff,3,0.5577570068951613
 'öffentlicher Nahverkehr',de,Verkehrswende,#8888ff,#8888ff,1,0.4989753149999998
+'Elektromobilität',de,Verkehrswende,#8888ff,#8888ff,3,0.4770974908608871
 'Fahrverbote',de,Verkehrswende,#8888ff,#8888ff,1,0.4145406785752015
 'Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3958091170127781
 'Pendlerpauschale',de,Verkehrswende,#8888ff,#8888ff,1,0.3902381417962499
@@ -27,7 +27,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
 'Radwege Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1941207514866294
 'autofreie Stadt',de,Verkehrswende,#8888ff,#8888ff,1,0.1899468765125306
-'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.18529355702656242
+'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1852935570265624
 'Wärmewende',de,Waermewende,#ffff00,#ffff00,1,0.1822864282619446
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1678910914378105
 'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.1609920393801394
