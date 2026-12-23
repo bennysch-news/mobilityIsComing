@@ -22,15 +22,15 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'hocheffizenter Verbrenner',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'Blowups Autobahn',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2182504570377839
-'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2179924200312499
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
 'Energiewende',de,Energiewende,#88ff88,#88ff88,3,0.2056923524584981
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
 'Radwege Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1941207514866294
 'autofreie Stadt',de,Verkehrswende,#8888ff,#8888ff,1,0.1899468765125306
+'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.18529355702656242
 'Wärmewende',de,Waermewende,#ffff00,#ffff00,1,0.1822864282619446
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1678910914378105
-'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.16099203938013945
+'Geo Engineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.1609920393801394
 'Industrie Klimawandel',de,Industrie,#000000,#000000,2,0.1597847557048241
 'Klimaextreme Klimawandel',de,Klimaextreme,#0000ff,#0000ff,1,0.1550193343619651
 'Flugverkehr Klimawandel',de,Verkehrswende,#8888ff,#8888ff,1,0.1359572474702888
