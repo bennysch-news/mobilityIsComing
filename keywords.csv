@@ -18,7 +18,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Klimakipppunkt',de,Tipping_Points,#ffff88,#ffff88,1,0.2309666701148264
 'Kerosinsteuer',de,Verkehrswende,#8888ff,#8888ff,1,0.2217532464140624
 'Urbane Hitzeinsel',de,Urbane_Hitzeinsel,#ff00ff,#ff00ff,1,0.2217517564842501
-'hocheffizenter Verbrenner',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'Blowups Autobahn',de,Verkehrswende,#8888ff,#8888ff,1,0.2211981909140624
 'Bahnverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.2182504570377839
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.21468585491052
@@ -26,7 +25,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Landwirtschaft Klimawandel',de,Landwirtschaft,#00ff00,#00ff00,2,0.2005707755453852
 'Radwege Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1941207514866294
 'autofreie Stadt',de,Verkehrswende,#8888ff,#8888ff,1,0.1899468765125306
-'Kreuzschiffe Klima',de,Verkehrswende,#8888ff,#8888ff,1,0.18801846227695304
+'hocheffizenter Verbrenner',de,Verkehrswende,#8888ff,#8888ff,1,0.18801846227695304
+'Kreuzschiffe Klima',de,Verkehrswende,#8888ff,#8888ff,1,0.188018462276953
 'Frachtverkehr Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.1852935570265624
 'Wärmewende',de,Waermewende,#ffff00,#ffff00,1,0.1822864282619446
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1678910914378105
